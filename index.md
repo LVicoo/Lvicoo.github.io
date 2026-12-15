@@ -1,11 +1,10 @@
 ---
 ---  
 
-I work on robot learning, with a focus   on **dexterous and nonprehensile manipulation**.
-MSc in Automation and Robotics Engineering
-and ex Allievo Ordinario at Scuola Superiore Sant'Anna.
+Robotics engeneer, interested in **dexterous manipulation, and loco-manipualtion**.<br>
+MSc in Automation and Robotics Engineering and Allievo Ordinario at Scuola Superiore Sant'Anna.
 
-[CV](CV_no_phone_mail.pdf) · [Email](mailto:leo.vico.01@gmail.com) · [LinkedIn](https://linkedin.com/in/leonardo-vico) · [GitHub](https://github.com/LVicoo)
+[CV](CV_no_phone_mail.pdf) · [LinkedIn](https://linkedin.com/in/leonardo-vico) · [GitHub](https://github.com/LVicoo)
 
 ## Research
 
@@ -21,5 +20,4 @@ Neural controllers with stability-by-design properties, using Sinkhorn ambiguity
 
 **Neural control of a soft robotic arm**<br>
 *CREATE Lab, EPFL, 2024*<br>
-Classical and neural controllers for the overactuated Helix manipulator,
-validated experimentally.
+Classical and neural controllers for the overactuated Helix manipulator.
