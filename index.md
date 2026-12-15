@@ -1,7 +1,7 @@
 ---
 ---  
 
-Robotics engeneer, interested in **dexterous manipulation, and loco-manipualtion**.<br>
+Robotics engineer, interested in **dexterous manipulation and loco-manipualtion**.<br>
 MSc in Automation and Robotics Engineering and Allievo Ordinario at Scuola Superiore Sant'Anna.
 
 [CV](CV_no_phone_mail.pdf) · [LinkedIn](https://linkedin.com/in/leonardo-vico) · [GitHub](https://github.com/LVicoo)
