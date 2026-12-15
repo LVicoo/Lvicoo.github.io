@@ -2,14 +2,14 @@
 ---  
 
 Robotics engineer, interested in **dexterous manipulation and loco-manipualtion**.<br>
-MSc in Automation and Robotics Engineering and Allievo Ordinario at Scuola Superiore Sant'Anna.
+MSc in Automation and Robotics Engineering and Graduate (Allievo Ordinario) at Scuola Superiore Sant'Anna.
 
 [CV](CV_no_phone_mail.pdf) · [LinkedIn](https://linkedin.com/in/leonardo-vico) · [GitHub](https://github.com/LVicoo)
 
 ## Research
 
 **Learning-based dynamic pushing on a moving conveyor**<br>
-*Mechanical Intelligence Lab, Sant'Anna, 2026*<br>
+*Mechanical Intelligence Lab, Sant'Anna, 2026 (Licenza thesis)*<br>
 State-based RL (PPO) for 3-DoF object pose control with a Franka Panda.
 Compares MLP/LSTM networks and Gaussian/categorical policies in MuJoCo Warp.
 Hardware transfer in progress.
