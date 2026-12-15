@@ -1,6 +1,5 @@
 ---
-title: Leonardo Vico
----
+---  
 
 I work on robot learning, with a focus   on **dexterous and nonprehensile manipulation**.
 MSc in Automation and Robotics Engineering (University of Pisa, 110/110 cum laude)
