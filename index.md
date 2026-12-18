@@ -68,9 +68,8 @@ Neural controllers with stability-by-design properties, using Sinkhorn ambiguity
 - **Autonomous quadcopters**, Sant'Anna Biorobotics Team, 2021–2023. Target following, planning and obstacle avoidance on a PX4 Vision quadcopter (C++, Python, ROS).
 - **DIY compliant hand**, 2017–2019. Underactuated robotic hand controlled by a sensor glove.
 
-## Education and awards
+## Education 
 
 - **Licenza, Robotics track**, Scuola Superiore Sant'Anna, 2020–2026. 100/100 cum laude. Full merit scholarship.
 - **MSc, Automation and Robotics Engineering**, University of Pisa, 2024–2026. 110/110 cum laude.
 - **BSc, Electronic Engineering**, University of Pisa, 2020–2024. 110/110 cum laude.
-- **National Science Olympiads**, 2015–2020. National-level competitor in mathematics, physics and informatics.
