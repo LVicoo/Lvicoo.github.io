@@ -1,0 +1,77 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.container-lg {
+  max-width: 860px;
+}
+
+.markdown-body figure {
+  margin: 0 0 16px;
+}
+
+.markdown-body figure video,
+.markdown-body figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.markdown-body figcaption {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #57606a;
+}
+
+.markdown-body figure.small {
+  max-width: 480px;
+}
+
+.media-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0 16px;
+}
+
+/* Side-by-side videos with different aspect ratios at equal height:
+   set each figure's flex to its width/height ratio. */
+.media-row.equal-height {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.media-row.equal-height figure {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .media-row.equal-height {
+    flex-direction: column;
+  }
+
+  .media-row.equal-height figure:first-child {
+    width: 60%;
+    align-self: center;
+  }
+}
+
+/* Vertical video beside its text; stacks on narrow screens */
+.media-side {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 0 20px;
+  align-items: start;
+}
+
+@media (max-width: 600px) {
+  .media-side {
+    grid-template-columns: 1fr;
+  }
+
+  .media-side figure {
+    max-width: 300px;
+  }
+}

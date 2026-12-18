@@ -1,5 +1,5 @@
 ---
----  
+---
 
 Robotics engineer, interested in **dexterous manipulation and loco-manipulation**.<br>
 MSc in Automation and Robotics Engineering and Graduate (Allievo Ordinario) at Scuola Superiore Sant'Anna.
@@ -8,16 +8,69 @@ MSc in Automation and Robotics Engineering and Graduate (Allievo Ordinario) at S
 
 ## Research
 
-**Learning-based dynamic pushing on a moving conveyor**<br>
-*Mechanical Intelligence Lab, Sant'Anna, 2026 (Licenza thesis)*<br>
+### Learning-based dynamic pushing on a moving conveyor
+
+*Mechanical Intelligence Lab, Sant'Anna, 2026 (Licenza thesis)*
+
+<figure>
+  <video src="media/pushing/conveyor-push_double_moving.mp4" autoplay muted loop playsinline controls></video>
+  <figcaption>Moving conveyor: real Franka Panda (left) and RViz (right)</figcaption>
+</figure>
+
+<figure>
+  <video src="media/pushing/conveyor-push_double_static-perturb.mp4#t=10" autoplay muted loop playsinline controls></video>
+  <figcaption>Static conveyor with hand perturbations</figcaption>
+</figure>
+
+<div class="media-row">
+  <figure>
+    <video src="media/pushing/train_moving.mp4" autoplay muted loop playsinline controls></video>
+    <figcaption>Training in MuJoCo Warp</figcaption>
+  </figure>
+  <figure>
+    <video src="media/pushing/twin_moving_b.mp4" autoplay muted loop playsinline controls></video>
+    <figcaption>Digital twin of the real setup</figcaption>
+  </figure>
+</div>
+
 State-based RL (PPO) for 3-DoF object pose control with a Franka Panda.
 Compares MLP/LSTM networks and Gaussian/categorical policies in MuJoCo Warp.
-Hardware transfer in progress.
+The policy is transferred to the real robot on both a static and a moving conveyor.
 
-**Distributionally robust learning of performance boosting controllers**<br>
-*DECODE Lab, EPFL, 2026 (Master's thesis)*<br>
+{% comment %} Uncomment the links that apply:
+[Slides (PDF)](media/pushing/slides.pdf) · [Code](https://github.com/LVicoo/REPO)
+{% endcomment %}
+
+### Neural control of a soft robotic arm
+
+*CREATE Lab, EPFL, 2024*
+
+<div class="media-side">
+  <figure>
+    <video src="media/softarm/20241014_153559%20-%20teleoperation%20-%20edited.mp4" autoplay muted loop playsinline controls></video>
+    <figcaption>Teleoperated grasping</figcaption>
+  </figure>
+  <div markdown="1">
+Classical and neural controllers for the overactuated Helix soft manipulator,
+validated experimentally. Includes camera-in-hand feedback control and
+motion-capture-based neural control for teleoperation.
+  </div>
+</div>
+
+### Distributionally robust learning of performance boosting controllers
+
+*DECODE Lab, EPFL, 2026 (Master's thesis)*
+
 Neural controllers with stability-by-design properties, using Sinkhorn ambiguity sets.
 
-**Neural control of a soft robotic arm**<br>
-*CREATE Lab, EPFL, 2024*<br>
-Classical and neural controllers for the overactuated Helix manipulator.
+## Earlier projects
+
+- **Autonomous quadcopters**, Sant'Anna Biorobotics Team, 2021–2023. Target following, planning and obstacle avoidance on a PX4 Vision quadcopter (C++, Python, ROS).
+- **DIY compliant hand**, 2017–2019. Underactuated robotic hand controlled by a sensor glove; first prize at a local DIY competition.
+
+## Education and awards
+
+- **Licenza, Robotics track**, Scuola Superiore Sant'Anna, 2020–2026. 100/100 cum laude. Full merit scholarship, ranked 1st in the national admission exam.
+- **MSc, Automation and Robotics Engineering**, University of Pisa, 2024–2026. 110/110 cum laude.
+- **BSc, Electronic Engineering**, University of Pisa, 2020–2024. 110/110 cum laude.
+- **National Science Olympiads**, 2015–2020. National-level competitor in mathematics, physics and informatics.
