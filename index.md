@@ -18,7 +18,7 @@ MSc in Automation and Robotics Engineering and Graduate (Allievo Ordinario) at S
 </figure>
 
 <figure>
-  <video src="media/pushing/conveyor-push_double_static-perturb.mp4#t=10" autoplay muted loop playsinline controls></video>
+  <video src="media/pushing/conveyor-push_double_static-perturb.mp4#t=5" autoplay muted loop playsinline controls></video>
   <figcaption>Static conveyor with hand perturbations</figcaption>
 </figure>
 
