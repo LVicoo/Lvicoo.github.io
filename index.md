@@ -4,7 +4,7 @@
 Robotics engineer, interested in **dexterous manipulation and loco-manipulation**.<br>
 MSc in Automation and Robotics Engineering and Graduate (Allievo Ordinario) at Scuola Superiore Sant'Anna.
 
-[CV](CV_no_phone_mail.pdf) · [LinkedIn](https://linkedin.com/in/leonardo-vico) · [GitHub](https://github.com/LVicoo)
+[CV](CV_Leonardo_Vico.pdf) · [LinkedIn](https://linkedin.com/in/leonardo-vico) · [GitHub](https://github.com/LVicoo)
 
 ## Research
 
@@ -41,6 +41,13 @@ The policy is transferred to the real robot on both a static and a moving convey
 [Slides (PDF)](media/pushing/slides.pdf) · [Code](https://github.com/LVicoo/REPO)
 {% endcomment %}
 
+
+### Distributionally robust learning of performance boosting controllers
+
+*DECODE Lab, EPFL, 2026 (Master's thesis)*
+
+Neural controllers with stability-by-design properties, using Sinkhorn ambiguity sets.
+
 ### Neural control of a soft robotic arm
 
 *CREATE Lab, EPFL, 2024*
@@ -57,11 +64,6 @@ motion-capture-based neural control for teleoperation.
   </div>
 </div>
 
-### Distributionally robust learning of performance boosting controllers
-
-*DECODE Lab, EPFL, 2026 (Master's thesis)*
-
-Neural controllers with stability-by-design properties, using Sinkhorn ambiguity sets.
 
 ## Earlier projects
 
