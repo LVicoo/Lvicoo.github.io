@@ -74,7 +74,7 @@ motion-capture-based neural control for teleoperation.
   <div markdown="1">
 **DIY compliant hand** · 2017–2018<br>
 Compliant underactuated tendon-driven hand, controlled through a variable-resistance sensor glove.
-Built (hand, glove and control software) as a hobby project during 3° y high school.
+Built (hand, glove and control software) as a hobby project during third year of high school.
   </div>
 </div>
 
