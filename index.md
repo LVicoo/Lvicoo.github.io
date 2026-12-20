@@ -13,13 +13,13 @@ MSc in Automation and Robotics Engineering and Graduate (Allievo Ordinario) at S
 *Mechanical Intelligence Lab, Sant'Anna, 2026 (Licenza thesis)*
 
 <figure>
-  <video src="media/pushing/conveyor-push_double_moving.mp4" autoplay muted loop playsinline controls></video>
-  <figcaption>Moving conveyor: real Franka Panda (left) and RViz (right)</figcaption>
+  <video src="media/pushing/conveyor-push_double_static-perturb.mp4#t=5" autoplay muted loop playsinline controls></video>
+  <figcaption>Static conveyor with hand perturbations</figcaption>
 </figure>
 
 <figure>
-  <video src="media/pushing/conveyor-push_double_static-perturb.mp4#t=5" autoplay muted loop playsinline controls></video>
-  <figcaption>Static conveyor with hand perturbations</figcaption>
+  <video src="media/pushing/conveyor-push_double_moving.mp4" autoplay muted loop playsinline controls></video>
+  <figcaption>Moving conveyor: real Franka Panda (left) and RViz (right)</figcaption>
 </figure>
 
 <div class="media-row">
