@@ -68,10 +68,10 @@ Neural controllers with stability-by-design properties, using Sinkhorn ambiguity
 **Autonomous quadcopters**, Sant'Anna Biorobotics Team, 2021–2023. Target following, planning and obstacle avoidance on a PX4 Vision quadcopter (C++, Python, ROS).
 
 <div class="project-row">
-  <img src="media/hand/diy_hand.jpg" alt="Tendon-driven hand">
+  <img src="media/hand/diy_hand.jpg" alt="Tendon-driven compliant hand">
   <div markdown="1">
 **DIY compliant hand** · 2017–2018<br>
-Compliant tendon-driven hand, controlled through a variable-resistance sensor glove.
+Compliant underactuated tendon-driven hand, controlled through a variable-resistance sensor glove.
 Built (hand, glove and control software) as a hobby project during 3° y high school.
   </div>
 </div>
