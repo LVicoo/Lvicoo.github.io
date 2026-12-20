@@ -66,7 +66,6 @@ Neural controllers with stability-by-design properties, using Sinkhorn ambiguity
 ## Earlier projects
 
 **Autonomous quadcopters**, Sant'Anna Biorobotics Team, 2021–2023. Target following, planning and obstacle avoidance on a PX4 Vision quadcopter (C++, Python, ROS).
-## Earlier projects
 
 <div class="project-row">
   <img src="media/hand/diy_hand.jpg" alt="Tendon-driven hand">
